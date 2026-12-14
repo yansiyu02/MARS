@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.log
+*.jsonl
+*.pt
+*.pth
+*.safetensors
+*.tar
+*.tar.gz
+.env
+.venv/
+env/*
+!env/run.sh
+runs/
+outputs/
+results/
+checkpoints/
+cache/
+test_tmp/
+# Versioned synthetic fixtures, not private datasets.
+!examples/*.jsonl
+!src/agentic_ts_model_selection/examples/*.jsonl
+build/
+dist/
+*.egg-info/
+.pytest_cache/

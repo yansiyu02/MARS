@@ -1,0 +1,4 @@
+# Base installation; CPU mock demo needs no GPU/model downloads.
+-e .
+# Optional real runtime: pip install '.[encoder]' or '.[encoder,vllm]'.
+# See docs/REAL_RUNTIME.md for Qwen3.5 / vLLM compatibility boundaries.

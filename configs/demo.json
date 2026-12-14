@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "mode": "mock",
+  "description": "Synthetic demonstration only; random retrieval and mock LLMs",
+  "arguments": {
+    "benchmark": "../examples/demo_queries.jsonl",
+    "memory_benchmark": "../examples/demo_memory.jsonl",
+    "output_dir": "../outputs/config_demo",
+    "seed": 42,
+    "limit": 4,
+    "top_k": 5,
+    "top_m": 20,
+    "actor_critic_max_rounds": 3,
+    "eval_batch_size": 2,
+    "mock_actor": true,
+    "use_evolving_skillhub": false,
+    "use_skill_reranker": false,
+    "use_skill_prompt": false,
+    "use_contrastive_cases": false
+  }
+}

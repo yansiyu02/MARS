@@ -1,0 +1,15 @@
+include README.md
+include LICENSE
+include pyproject.toml
+include requirements.txt
+recursive-include src *.py *.json *.jsonl
+recursive-include configs *.json
+recursive-include examples *.jsonl
+recursive-include tests *.py
+recursive-include rerun *.py *.md
+recursive-include reviewer_experiments *.py *.md
+recursive-include docs *.md *.json
+include project_paths.py
+include env/run.sh
+recursive-include scripts *.py *.sh
+global-exclude __pycache__ *.py[cod] *.log
